@@ -1,2 +1,6 @@
 ajout des nouvelles fontionalite
+<<<<<<< HEAD
 ajout de ma doc
+=======
+ajout test etant sur suite-doc2
+>>>>>>> 2cf5edd (Modification de la doc)
